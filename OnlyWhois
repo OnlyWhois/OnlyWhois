@@ -1,6 +1,6 @@
 -- Main Script sin sistema de key
 local success, response = pcall(function()
-    return game:HttpGet("https://raw.githubusercontent.com/OnlyWhois/Chat-Spy-OnlyWhois/refs/heads/main/ChatSpyOnlyWhois?token=GHSAT0AAAAAADPYGVMQUGV7H62AOVZ4U5JI2JAOZSA", true)
+    return game:HttpGet("https://raw.githubusercontent.com/OnlyWhois/OnlyWhois/refs/heads/main/OnlyWhois", true)
 end)
 
 if success then
