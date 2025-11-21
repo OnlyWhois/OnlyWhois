@@ -1,0 +1,22 @@
+-- Main Script sin sistema de key
+local success, response = pcall(function()
+    return game:HttpGet("https://raw.githubusercontent.com/OnlyWhois/Chat-Spy-OnlyWhois/refs/heads/main/ChatSpyOnlyWhois?token=GHSAT0AAAAAADPYGVMQUGV7H62AOVZ4U5JI2JAOZSA", true)
+end)
+
+if success then
+    local Games = loadstring(response)()
+    for PlaceID, Execute in pairs(Games) do
+        if PlaceID == game.PlaceId then
+            local ok, scriptResponse = pcall(function()
+                return game:HttpGet(Execute)
+            end)
+            if ok then
+                loadstring(scriptResponse)()
+            else
+                warn("Error al cargar el script del juego.")
+            end
+        end
+    end
+else
+    warn("No se pudo cargar el loader.")
+end
